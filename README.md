@@ -1,8 +1,6 @@
 # **Construction Project Management System (Python)**
 
-A Python console application designed to help **XYZ Company** efficiently manage its construction projects.  
-This system allows users to keep track of all ongoing and completed projects, monitor project statuses, and manage worker allocation in a simple, interactive console interface.  
-It ensures that projects are properly organized, deadlines are monitored, and resources are effectively used.
+A Python console application designed to help XYZ Company efficiently manage its construction projects. This system allows users to keep track of all ongoing and completed projects, monitor project statuses, and manage worker allocation in a simple, interactive console interface. It ensures that projects are properly organized, deadlines are monitored, and resources are effectively used
 
 ---
 
@@ -24,13 +22,15 @@ It ensures that projects are properly organized, deadlines are monitored, and re
 
 Clone the repository:  
 
-git clone https://github.com/Ama-Dombawela/Construction-Project-Management-System.git
+    git clone https://github.com/Ama-Dombawela/Construction-Project-Management-System.git
 
 Navigate to the folder and run:
 
-python main.py
+    python main.py
+
+---
 
 ## **Dependencies**
 
-Python 3.x (datetime module)
+    Python 3.x (datetime module)
 
